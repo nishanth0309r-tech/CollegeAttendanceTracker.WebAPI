@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CollegeAttendanceTracker.Application/CollegeAttendanceTracker.Application.csproj" />
+  <Project Path="CollegeAttendanceTracker.Domain/CollegeAttendanceTracker.Domain.csproj" />
+  <Project Path="CollegeAttendanceTracker.Infrastructure/CollegeAttendanceTracker.Infrastructure.csproj" />
+  <Project Path="CollegeAttendanceTracker.Shared/CollegeAttendanceTracker.Shared.csproj" />
+  <Project Path="CollegeAttendanceTracker.WebAPI/CollegeAttendanceTracker.WebAPI.csproj" />
+</Solution>

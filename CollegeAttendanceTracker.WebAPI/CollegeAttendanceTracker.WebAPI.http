@@ -1,0 +1,6 @@
+@CollegeAttendanceTracker.WebAPI_HostAddress = http://localhost:5000
+
+GET {{CollegeAttendanceTracker.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
